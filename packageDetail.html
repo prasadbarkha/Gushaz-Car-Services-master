@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Gushaz Car Rental Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <!-- <a href="#" class="text-muted me-4"><i class="fas fa-map-marker-alt text-primary me-2"></i>Find
+                            A Location</a> -->
+                        <a href="tel:(+263) 776 096 331" class="text-white me-4"><i
+                                class="fas fa-phone-alt text-white me-2"></i>(+263) 776 096 331</a>
+                        <a href="mailto:info@gushaztourscarrentals.com" class="text-white me-0"><i
+                                class="fas fa-envelope text-white me-2"></i>info@gushaztourscarrentals.com</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="index.html" class="navbar-brand p-0">
+                    <img src="img/Gushaz logo 2.png" alt="Logo" style="height: 200px; width: 200px">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="service.html" class="nav-item nav-link">Service</a>
+                        <a href="package.html" class="nav-item nav-link">Our Packages</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="package.html" class="btn btn-primary rounded-pill py-2 px-4">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-breadcrumb">
+        <div class="container text-center py-5" style="max-width: 900px;">
+            <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Package Details</h4>
+            <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="package.html">Packages</a></li>
+                <li class="breadcrumb-item active text-primary">Packages Details</li>
+            </ol>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <div class="container-fluid trip-section">
+        <div class="" style='width: 94%'>
+            <div class="row g-8 align-items-center">
+                <!-- Image Section -->
+                <div class="col-md-6">
+                    <div class="image-grid" id="image-grid">
+                        <!-- Images will be inserted here dynamically -->
+                    </div>
+                </div>
+
+                <!-- Content Section - Updated with IDs for dynamic binding -->
+                <div class="col-md-6 trip-part">
+                    <div class="trip-tag">
+                        <img src="img/map.svg" alt="map" style="margin-right: 5px; margin-bottom: 4px;"> <span
+                            id="package-category">Adventure</span>
+                    </div>
+                    <h2 class="trip-title" id="package-name">Loading package...</h2>
+                    <p class="trip-desc" id="package-desc">Loading description...</p>
+
+                    <div class="trip-info">
+                        <p><i class="bi bi-clock-fill"></i> <span id="package-duration">Loading duration...</span></p>
+                        <p><i class="bi bi-geo-alt-fill"></i> <span id="package-location">Loading location...</span></p>
+                    </div>
+                     <a href="contact.html">
+                        
+                    <button class="btn btn-contact">Contact US</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="py-4 ps-0 d-flex flex-column custom-navbar" style="width: 85%; justify-self: center;">
+        <!-- Nav Tabs -->
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <a class="nav-link active" href="#overview" data-bs-toggle="tab" data-bs-target="#overview" role="tab"
+                    aria-controls="overview" aria-selected="true">
+                    Overview
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" href="#itinerary" data-bs-toggle="tab" data-bs-target="#itinerary" role="tab"
+                    aria-controls="itinerary" aria-selected="false">
+                    Itinerary
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" href="#inclusions" data-bs-toggle="tab" data-bs-target="#inclusions" role="tab"
+                    aria-controls="inclusions" aria-selected="false">
+                    Inclusions/Exclusions
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" href="#additional" data-bs-toggle="tab" data-bs-target="#additional" role="tab"
+                    aria-controls="additional" aria-selected="false">
+                    Additional Info
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link" href="#adventure" data-bs-toggle="tab" data-bs-target="#adventure" role="tab"
+                    aria-controls="additional" aria-selected="false">
+                    Adventure Activities
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="row" style="width: 85%; justify-self: center;">
+        <!-- Left Section: Overview + Itinerary -->
+        <div class="col-md-8">
+            <!-- Package Overview -->
+            <div class="section" id="overview">
+                <div class="card itinerary-card">
+                    <h3 class="section-title">Package Overview</h3>
+                    <p id="package-overview">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry...
+                    </p>
+                </div>
+            </div>
+
+            <!-- Itinerary -->
+            <div class="section" id="itinerary">
+                <div class="card itinerary-card">
+                    <h3 class="section-title">Itinerary</h3>
+                    <div id="itinerary-content">
+                        <!-- JS will inject itinerary items here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Section: Car Rentals -->
+        <div class="col-md-4" style="margin-top: 20px;">
+            <div class="card-rental">
+                <h5>Car Rentals & Transfers</h5>
+
+                <div class="rental-item">
+                    <span>Per-Km Rate (beyond 200km/day)</span>
+                    <strong>$0.90/km</strong>
+                </div>
+                <div class="rental-item">
+                    <span>Driver Fee (Optional)</span>
+                    <strong>$25/day</strong>
+                </div>
+                <div class="rental-item">
+                    <span>Harare ↔ Victoria Falls</span>
+                    <strong>$1,800</strong>
+                </div>
+
+                <hr />
+
+                <h5 class="mt-4">Discounts Available</h5>
+
+                <div class="rental-item">
+                    <img src="img/percentage.svg" alt="percentage" class="icon" />
+                    <span>10% off 7-day+ rentals</span>
+                </div>
+                <div class="rental-item">
+                    <img src="img/group.svg" alt="group" class="icon" />
+                    <span>15% off group tours (8+)</span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Inclusions/Exclusions - Updated with dynamic content containers -->
+        <div class="section" id="inclusions">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card-same">
+                        <h5 class="mb-4">Inclusions</h5>
+                        <div id="inclusions-content">
+                            <!-- Inclusions will be inserted here by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-same">
+                        <h5 class="mb-4">Exclusions</h5>
+                        <div id="exclusions-content">
+                            <!-- Exclusions will be inserted here by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-same1">
+                        <h6><img src="img/hand.svg" alt="check" style="margin-right: 7px;">Booking Terms</h6>
+                        <div id="booking-terms">
+                            <!-- Booking terms will be inserted here by JavaScript -->
+                        </div>
+                        <h6 class="mt-4"><img src="img/calndr.svg" alt="check" style="margin-right: 7px;">Cancellation
+                            Policy</h6>
+                        <div id="cancellation-policy">
+                            <!-- Cancellation policy will be inserted here by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Info -->
+        <div class="section" id="additional">
+            <!-- This will be populated by JavaScript -->
+            <div class="rafting-container">
+                <div class="rafting-image"></div>
+                <div class="rafting-content">
+                    <!-- Title, Description, Info -->
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Adventure activities -->
+        <div class="section" id="adventure" >
+            <div class="text-center" style="border: 1px solid red;">
+                <h3 class="activities-title">Adventure <span>Activities</span></h3>
+            </div>
+            <div class="row g-4" >
+                <!-- Dynamic content will be injected here -->
+            </div>
+        </div>
+        <!-- Adventure activities -->
+    </div>
+
+    <!-- </div> -->
+
+    <!-- Footer Start -->
+     <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <div class="footer-item">
+                            <h4 class="text-white mb-4">About Us</h4>
+                            <p class="mb-3">Gushaz Tours & Car Rentals is a trusted travel company based in Victoria
+                                Falls, offering safe, personalized car rentals and unforgettable safari, adventure, and
+                                sightseeing experiences across Zimbabwe and beyond.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Quick Links</h4>
+                        <a href="about.html"><i class="fas fa-angle-right me-2"></i>About</a>
+                        <a href="service.html"><i class="fas fa-angle-right me-2"></i>Services</a>
+                        <a href="package.html"><i class="fas fa-angle-right me-2"></i>Our Packages</a>
+                        <a href="contact.html"><i class="fas fa-angle-right me-2"></i>Contact us</a>
+
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Business Hours</h4>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Mon - Friday:</h6>
+                            <p class="text-white mb-0">09.00 am to 07.00 pm</p>
+                        </div>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Saturday:</h6>
+                            <p class="text-white mb-0">10.00 am to 05.00 pm</p>
+                        </div>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Vacation:</h6>
+                            <p class="text-white mb-0">All Sunday is our vacation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Contact Info</h4>
+                        <a><i class="fa fa-map-marker-alt me-2"></i> 54 Dale Crescent, Victoria Falls, Zimbabwe
+                        </a>
+                        <a href="mailto:info@example.com"><i
+                                class="fas fa-envelope me-2"></i>info@gushaztourscarrentals.com</a>
+                        <a href="tel:+012 345 67890"><i class="fas fa-phone me-2"></i>+263 776 096 331</a>
+                        <a href="tel:+012 345 67890" class="mb-3"><i class="fas fa-print me-2"></i>+263 777 833 756</a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                 <div class="col-5">
+                <div class="position-relative">
+                            <form id="subscribe">
+                                <input name="subscribeEmail" class="form-control rounded-pill w-100 py-3 ps-4 pe-5"
+                                    type="email" placeholder="Enter your email" required>
+                                <button type="submit"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </form>
+                        </div>
+                        </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-md-0">
+                    <span class="text-body"><a href="#" class="border-bottom text-white"><i
+                                class="fas fa-copyright text-light me-2"></i>Copyright 2025 © Gushaz Tours & Car
+                            Rentals</a>, All right
+                        reserved.</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end text-body">
+                    <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
+                    <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
+                    <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                    Designed By <a class="border-bottom text-white" href="https://techbinary.net/">TechBinary</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <script>
+        // Back to top button
+        window.addEventListener('scroll', () => {
+            const backToTop = document.querySelector('.back-to-top');
+            if (backToTop) backToTop.classList.toggle('show', window.pageYOffset > 300);
+        });
+
+        const backToTopBtn = document.querySelector('.back-to-top');
+        if (backToTopBtn) {
+            backToTopBtn.addEventListener('click', e => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Spinner removal
+        window.addEventListener('load', () => {
+            const spinner = document.getElementById('spinner');
+            if (spinner) setTimeout(() => spinner.classList.remove('show'), 500);
+        });
+
+        // Tab functionality
+        document.querySelectorAll('#myTab .nav-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+                if (this.getAttribute('href').startsWith('#')) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        document.querySelectorAll('#myTab .nav-link').forEach(nav => nav.classList.remove('active'));
+                        this.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Load package data from API
+        async function loadPackageData() {
+            const params = new URLSearchParams(window.location.search);
+            const packageId = params.get("id");
+
+            if (!packageId) {
+                console.error("No package ID provided");
+                return showErrorState();
+            }
+
+            try {
+                const response = await fetch(`https://gushaztourscarrentalsbackend.gushaztourscarrentals.com/api/packages/getPackagebyId/${packageId}`);
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+                const result = await response.json();
+                if (result.code === 200 && result.data) {
+                    renderPackage(result.data);
+                } else {
+                    console.error("Invalid package data");
+                    showErrorState();
+                }
+            } catch (error) {
+                console.error("Fetch error:", error);
+                showErrorState();
+            }
+        }
+
+        function showErrorState() {
+            document.getElementById('package-name').textContent = "Package information unavailable";
+            document.getElementById('package-desc').textContent = "We couldn't load the package details. Please try again later.";
+            document.getElementById('package-duration').textContent = "Duration not available";
+            document.getElementById('package-location').textContent = "Location not available";
+            document.getElementById('package-overview').textContent = "Package overview not available";
+        }
+
+        function renderPackage(packageData) {
+            // Basic Info
+            document.getElementById('package-name').textContent = packageData.package_name || '';
+            document.getElementById('package-desc').textContent = packageData.description || '';
+            document.getElementById('package-duration').textContent = packageData.duration || '';
+            document.getElementById('package-location').textContent = packageData.location || '';
+            document.getElementById('package-overview').textContent = packageData.description || '';
+
+            const imageGrid = document.getElementById('image-grid');
+            imageGrid.innerHTML = '';
+            const liveURL = "https://gushaztourscarrentalsbackend.gushaztourscarrentals.com/uploads/";
+            var localURL = "http://localhost:6009/uploads/"
+            if (packageData.package_image) {
+                const img = document.createElement('img');
+                img.src = liveURL + packageData.package_image;
+                img.alt = 'Main Package Image';
+                img.classList.add('img-fluid')
+                imageGrid.appendChild(img);
+            }
+
+            // Itinerary
+            const itineraryContainer = document.getElementById('itinerary-content');
+            const days = packageData.days || [];
+
+            itineraryContainer.innerHTML = days.length > 0
+                ? days.map((day, index) => `
+    <div class="itinerary-item">
+        <span class="day-badge">DAY ${index + 1}</span>
+        <div class="itinerary-content">
+            <h4 class="itinerary-title">${day.title || ''}</h4>
+            <p class="itinerary-description">${day.description || ''}</p>
+        </div>
+        <div class="bullet-point"></div>
+    </div>
+  `).join('')
+                : '<p>No itinerary information available</p>';
+
+
+            // Inclusions
+            const inclusionsContainer = document.getElementById('inclusions-content');
+            inclusionsContainer.innerHTML = (packageData.inclusions || []).map(item => {
+                return item.description.split(',').map(point => `
+            <p><img src="img/green.svg" alt="included" style="margin-right: 6px;"> ${point.trim()}</p>
+        `).join('');
+            }).join('') || '<p>No inclusions information available</p>';
+
+            // Exclusions
+            const exclusionsContainer = document.getElementById('exclusions-content');
+            exclusionsContainer.innerHTML = (packageData.exclusions || []).map(item => {
+                return item.title.split(',').map(point => `
+            <p><img src="img/red.svg" alt="excluded" style="margin-right: 6px;"> ${point.trim()}</p>
+        `).join('');
+            }).join('') || '<p>No exclusions information available</p>';
+
+            // Booking Terms
+            const bookingTerms = packageData.booking_term || {};
+            document.getElementById('booking-terms').innerHTML = `
+        <p>${bookingTerms.deposit_policy || 'Deposit required'} to confirm</p>
+        <p>Final payment ${bookingTerms.final_payment || 'due before travel'}</p>
+     `;
+
+            // Cancellation Policy
+            const cancellationContainer = document.getElementById('cancellation-policy');
+            cancellationContainer.innerHTML = (packageData.cancellation_policies || []).map(policy => `
+        <p><strong>${policy.days_before}:</strong> ${policy.refund_policy}</p>
+     `).join('') || '<p>No cancellation policy available</p>';
+
+            // Render all activities
+            renderActivities(packageData.activities || []);
+
+            renderAdventureActivities(packageData?.adventure_activities || []);
+        }
+
+        function renderActivities(activities) {
+            var imageURL = "http://localhost:6009/uploads/"
+            var liveimageURL = "https://gushaztourscarrentalsbackend.gushaztourscarrentals.com/uploads/"
+
+            const activitiesContainer = document.getElementById('activities-container');
+
+            if (!activitiesContainer) {
+                const additionalSection = document.getElementById('additional');
+                if (additionalSection) {
+                    additionalSection.innerHTML = '';
+                    const container = document.createElement('div');
+                    container.id = 'activities-container';
+                    container.className = 'activities-container';
+                    additionalSection.appendChild(container);
+                }
+            }
+
+            const container = document.getElementById('activities-container');
+            if (!container) return;
+
+            if (activities.length === 0) {
+                container.innerHTML = '<p>No activities available</p>';
+                return;
+            }
+
+            container.innerHTML = activities.map(activity => {
+                const imagePath = activity.activity_image ? `${liveimageURL}${activity.activity_image}` : "";
+
+                console.log("imagePath", imagePath);
+
+
+                return `
+        <div class="rafting-container" data-activity-id="${activity.activity_id}">
+            <div class="rafting-image" style="background-image: url('${imagePath}');"></div>
+            <div class="rafting-content">
+                <h1 class="rafting-title">${activity.title || ''}</h1>
+                <p class="rafting-description">${activity.description || ''}</p>
+
+                <div class="activity-info">
+                    ${activity.duration ? `
+                        <div class="info-item">
+                            <div class="info-icon red"></div>
+                            <div class="info-text">${activity.duration}</div>
+                        </div>
+                    ` : ''}
+                    
+                    ${activity.location ? `
+                        <div class="info-item">
+                            <div class="info-icon location"></div>
+                            <div class="info-text">${activity.location}</div>
+                        </div>
+                    ` : ''}
+                </div>
+
+                <div class="content-card">
+                    <div class="content-grid">
+                        ${activity.includes ? `
+                            <div class="content-section">
+                                <h3>What's Included:</h3>
+                                <p>${activity.includes}</p>
+                            </div>
+                        ` : ''}
+                        
+                        ${activity.who_should_come ? `
+                            <div class="content-section">
+                                <h3>Who Should Come:</h3>
+                                <p>${activity.who_should_come}</p>
+                            </div>
+                        ` : ''}
+                    </div>
+
+                    ${activity.seasonality ? `
+                        <div class="seasonality-section">
+                            <h3>Seasonality:</h3>
+                            ${renderSeasonality(activity.seasonality)}
+                        </div>
+                    ` : ''}
+                </div>
+
+                <div class="pricing-section">
+                    <div class="pricing-header">
+                        <h2 class="pricing-title">Pricing</h2>
+                        <div class="pricing-amount">
+                            ${activity.pricing && activity.pricing !== "N/A"
+                        ? `US$ ${parseFloat(activity.pricing).toFixed(2)}/Package`
+                        : activity.pricing === "N/A"
+                            ? "N/A"
+                            : "Price on request"}
+                        </div>
+                    </div>
+
+                    ${activity.booking_details ? `
+                        <div class="booking-details">
+                            <div class="booking-details-title">Booking Details</div>
+                            <div class="booking-details-text">${activity.booking_details}</div>
+                        </div>
+                    ` : ''}
+                </div>
+            </div>
+        </div>
+        `;
+            }).join('');
+        }
+
+
+
+        // Helper function to render seasonality information
+        function renderSeasonality(seasonality) {
+            if (!seasonality) return '';
+
+            const seasons = seasonality.split(';').map(s => s.trim()).filter(s => s);
+
+            return seasons.map(season => `
+        <div class="season-item">
+            <div class="season-label">${season}</div>
+        </div>
+     `).join('');
+        }
+
+function renderAdventureActivities(adventureActivities = []) {
+    const container = document.getElementById('adventure');
+    if (!container) return;
+
+    if (adventureActivities.length === 0) {
+        container.innerHTML = '<p class="text-center">No adventure activities available.</p>';
+        return;
+    }
+
+    let html = `
+        <div class="text-center mb-4">
+            <h3 class="activities-title">Adventure <span>Activities</span></h3>
+        </div>
+        <div class="row g-4">
+    `;
+
+    html += adventureActivities.map(activity => {
+        // Limit description to first 10 words
+        const description = (activity.description || '').split(" ").slice(0, 7).join(" ")+ '...';
+        return `
+            <div class="col-md-4">
+                <div class="card-img text-center py-2">
+                    <img src="img/adv_2.svg" alt="info" class="adventr-image mx-auto d-block">
+                    <h6 class="mt-3">${activity.title || ''}</h6>
+                    <p>${description}</p>
+                </div>
+            </div>
+        `;
+    }).join('');
+
+    html += `</div>`;
+    container.innerHTML = html;
+}
+
+
+
+
+        document.addEventListener('DOMContentLoaded', loadPackageData);
+    </script>
+
+
+</body>
+
+</html>

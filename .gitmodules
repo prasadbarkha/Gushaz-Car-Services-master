@@ -1,0 +1,3 @@
+[submodule "admin/Gushaz-Admin-pannel"]
+	path = admin/Gushaz-Admin-pannel
+	url = https://github.com/Tech-Binary/Gushaz-Admin-pannel.git

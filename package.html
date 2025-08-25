@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Gushaz Car Rental Services</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid topbar bg-secondary d-none d-xl-block w-100">
+        <div class="container">
+            <div class="row gx-0 align-items-center" style="height: 45px;">
+                <div class="col-lg-6 text-center text-lg-start mb-lg-0">
+                    <div class="d-flex flex-wrap">
+                        <!-- <a href="#" class="text-muted me-4"><i class="fas fa-map-marker-alt text-primary me-2"></i>Find
+                            A Location</a> -->
+                        <a href="tel:(+263) 776 096 331" class="text-white me-4"><i
+                                class="fas fa-phone-alt text-white me-2"></i>(+263) 776 096 331</a>
+                        <a href="mailto:info@gushaztourscarrentals.com" class="text-white me-0"><i
+                                class="fas fa-envelope text-white me-2"></i>info@gushaztourscarrentals.com</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar & Hero Start -->
+    <div class="container-fluid nav-bar sticky-top px-0 px-lg-4 py-2 py-lg-0">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a href="index.html" class="navbar-brand p-0">
+                    <img src="img/Gushaz logo 2.png" alt="Logo" style="height: 200px; width: 200px">
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav mx-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="service.html" class="nav-item nav-link">Service</a>
+                        <a href="package.html" class="nav-item nav-link active">Our Packages</a>
+
+                        <!-- <div class="nav-item dropdown"> -->
+                        <!-- <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a> -->
+                        <!-- <div class="dropdown-menu m-0"> -->
+                        <!-- <a href="feature.html" class="dropdown-item">Our Packages</a> -->
+                        <!-- <a href="cars.html" class="dropdown-item">Our Cars</a>  -->
+                        <!-- <a href="team.html" class="dropdown-item">Our Team</a>  -->
+                        <!-- <a href="testimonial.html" class="dropdown-item">Testimonial</a>  -->
+                        <!-- <a href="404.html" class="dropdown-item">404 Page</a>  -->
+                        <!-- </div> -->
+                        <!-- </div> -->
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="package.html" class="btn btn-primary rounded-pill py-2 px-4">Get Started</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar & Hero End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-breadcrumb">
+        <div class="container text-center py-5" style="max-width: 900px;">
+            <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Our Packages</h4>
+            <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active text-primary">Packages Details</li>
+            </ol>
+        </div>
+    </div>
+
+
+
+
+    <!---Package cards-->
+
+    <div class="container py-5">
+        <!-- Title -->
+        <div class="package-title">
+            <h2>Our <span>packages</span></h2>
+            <p class="text-muted">
+                It has survived not only five centuries, but also the leap into electronic
+                typesetting,<br> remaining essentially unchanged.
+            </p>
+        </div>
+
+        <!-- Package Cards Container -->
+        <div class="row g-4" id="packageCardsContainer">
+            <!-- Cards will be injected here by JS -->
+        </div>
+    </div>
+
+    <!-- Footer Start -->
+   <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <div class="footer-item">
+                            <h4 class="text-white mb-4">About Us</h4>
+                            <p class="mb-3">Gushaz Tours & Car Rentals is a trusted travel company based in Victoria
+                                Falls, offering safe, personalized car rentals and unforgettable safari, adventure, and
+                                sightseeing experiences across Zimbabwe and beyond.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Quick Links</h4>
+                        <a href="about.html"><i class="fas fa-angle-right me-2"></i>About</a>
+                        <a href="service.html"><i class="fas fa-angle-right me-2"></i>Services</a>
+                        <a href="package.html"><i class="fas fa-angle-right me-2"></i>Our Packages</a>
+                        <a href="contact.html"><i class="fas fa-angle-right me-2"></i>Contact us</a>
+
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Business Hours</h4>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Mon - Friday:</h6>
+                            <p class="text-white mb-0">09.00 am to 07.00 pm</p>
+                        </div>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Saturday:</h6>
+                            <p class="text-white mb-0">10.00 am to 05.00 pm</p>
+                        </div>
+                        <div class="mb-3">
+                            <h6 class="text-muted mb-0">Vacation:</h6>
+                            <p class="text-white mb-0">All Sunday is our vacation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-6 col-xl-3">
+                    <div class="footer-item d-flex flex-column">
+                        <h4 class="text-white mb-4">Contact Info</h4>
+                        <a><i class="fa fa-map-marker-alt me-2"></i> 54 Dale Crescent, Victoria Falls, Zimbabwe
+                        </a>
+                        <a href="mailto:info@example.com"><i
+                                class="fas fa-envelope me-2"></i>info@gushaztourscarrentals.com</a>
+                        <a href="tel:+012 345 67890"><i class="fas fa-phone me-2"></i>+263 776 096 331</a>
+                        <a href="tel:+012 345 67890" class="mb-3"><i class="fas fa-print me-2"></i>+263 777 833 756</a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                 <div class="col-5">
+                <div class="position-relative">
+                            <form id="subscribe">
+                                <input name="subscribeEmail" class="form-control rounded-pill w-100 py-3 ps-4 pe-5"
+                                    type="email" placeholder="Enter your email" required>
+                                <button type="submit"
+                                    class="btn btn-secondary rounded-pill position-absolute top-0 end-0 py-2 mt-2 me-2">Subscribe</button>
+                            </form>
+                        </div>
+                        </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-md-0">
+                    <span class="text-body"><a href="#" class="border-bottom text-white"><i
+                                class="fas fa-copyright text-light me-2"></i>Copyright 2025 © Gushaz Tours & Car
+                            Rentals</a>, All right
+                        reserved.</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end text-body">
+                    <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
+                    <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
+                    <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                    Designed By <a class="border-bottom text-white" href="https://techbinary.net/">TechBinary</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-secondary btn-lg-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const container = document.getElementById("packageCardsContainer");
+            let liveAPIURL = "https://gushaztourscarrentalsbackend.gushaztourscarrentals.com"
+            let devAPIURL = "http://localhost:6009"
+            var imageURL = "http://localhost:6009/uploads/"
+            var liveimageURL = "https://gushaztourscarrentalsbackend.gushaztourscarrentals.com/uploads/"
+
+            fetch(`${liveAPIURL}/api/packages/getAllPackages`)
+                .then(res => res.json())
+                .then(data => {
+                    if (data.code !== 200 || !Array.isArray(data.data) || data.data.length === 0) {
+                        container.innerHTML = `
+                            <div class="d-flex justify-content-center align-items-center" style="height: 200px; font-weight: bold;">
+                            No packages available.
+                            </div>`;
+                           return;
+                         }
+
+
+                    data.data.forEach(pkg => {
+                        // Prepare texts
+                        const fullDesc = pkg.description || "";
+                        const words = fullDesc.split(" ");
+                        const needsReadMore = words.length > 7;
+                        const shortDesc = needsReadMore ? words.slice(0, 6).join(" ") + "..." : fullDesc;
+                        const tripType = pkg.trip_type || "Location not specified";
+                        const location = pkg.location || "Location not specified";
+                        const duration = pkg.duration || "Duration not specified";
+
+                        // Pick first inclusion summary or fallback text
+                        const firstInclusion = (pkg.inclusions && pkg.inclusions.length > 0)
+                            ? pkg.inclusions[0].description.split(",")[0]
+                            : "Inclusions available";
+
+                        const imgSrc = pkg.package_image ? `${liveimageURL}${pkg.package_image}` : "";
+
+                        const badgeText = pkg.duration.replace("Days", "D").replace("Nights", "N").replace(/\s/g, "");
+
+                        const readMoreButton = needsReadMore
+                            ? `<button class="btn btn-link p-0 read-more-btn" style="font-size: 14px;">Read More</button>`
+                            : '';
+
+                        const cardHTML = `
+          <div class="col-md-4">
+            <div class="card-custom">
+              <div class="position-relative">
+                <img src="${imgSrc}" class="card-img-top" alt="${pkg.package_name}">
+                <span class="badge-custom">
+                  <img src="img/map.svg" alt="map" style="margin-right: 5px; margin-bottom: 4px;">
+                  ${tripType}
+                </span>
+              </div>
+              <div class="card-body card-body-custom">
+                <h5 class="fw-bold card-title-container">
+                  <span class="card-title-text">${pkg.package_name}</span>
+                </h5>
+                <div class="trip-desc-container mb-4">
+                  <span class="trip-desc" data-fulltext="${fullDesc}">${shortDesc}</span>
+                  ${readMoreButton}
+                </div>
+                
+                <div class="icon-text"><img src="img/roadmap.svg" alt="map"> ${location}</div>
+                <div class="icon-text"><img src="img/calndr.svg" alt="map"> ${duration}</div>
+                <div class="icon-text"><img src="img/diner.svg" alt="map"> ${firstInclusion}</div>
+                <button class="btn btn-view" onclick="location.href='packageDetail.html?id=${pkg.package_id}'">View Details</button>            </div>
+          </div>`;
+
+                        container.insertAdjacentHTML("beforeend", cardHTML);
+                    });
+
+                    // Add Read More toggle functionality
+                    container.querySelectorAll(".read-more-btn").forEach(button => {
+                        button.addEventListener("click", () => {
+                            const descSpan = button.previousElementSibling;
+                            const fullText = descSpan.getAttribute("data-fulltext");
+                            const isExpanded = button.textContent === "Read Less";
+
+                            if (isExpanded) {
+                                const words = fullText.split(" ");
+                                descSpan.textContent = words.slice(0, 6).join(" ") + "...";
+                                button.textContent = "Read More";
+                            } else {
+                                descSpan.textContent = fullText;
+                                button.textContent = "Read Less";
+                            }
+                        });
+                    });
+                })
+                .catch(error => {
+                    container.innerHTML = "<p>Error loading packages.</p>";
+                    console.error("Error fetching packages:", error);
+                });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
